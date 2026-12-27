@@ -1,0 +1,10 @@
+name: ara5713
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Letters & Diaries Guide — Interactive letters & diaries guide with educational guidance, myths and truths and FAQs (ARA 5713, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5713:
+    main: src/main.cr
